@@ -1,0 +1,7 @@
+{
+  "name": "UPDATE APP 1  PHOTOBOOTH V2  2.4.7",
+  "description": "perbaikan keseluruhan",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
